@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="2" height="2" tilewidth="16" tileheight="16" infinite="0" nextlayerid="3" nextobjectid="2">
+ <tileset firstgid="1" source="all.tsx"/>
+ <layer id="1" name="图块层 1" width="2" height="2">
+  <data encoding="csv">
+16,17,
+55,56
+</data>
+ </layer>
+ <objectgroup id="2" name="object">
+  <object id="1" x="11.0247" y="7.45149">
+   <polygon points="0,0 4.79335,-6.44924 9.10737,-6.40566 13.6828,0.697215 18.6941,7.8001 18.7812,15.4695 11.4169,19.4349 -4.5319,17.474 -11.2426,11.4605"/>
+  </object>
+ </objectgroup>
+</map>

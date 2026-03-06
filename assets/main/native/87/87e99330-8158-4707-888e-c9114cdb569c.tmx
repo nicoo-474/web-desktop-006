@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="3">
+ <tileset firstgid="1" name="isometric_grass" tilewidth="16" tileheight="16" spacing="2" margin="1" tilecount="256" columns="16">
+  <image source="../img/isometric_grass.png" width="288" height="288"/>
+  <tile id="16">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="5" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="17">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="16" height="10"/>
+   </objectgroup>
+  </tile>
+  <tile id="18">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="24">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="7" y="5" width="9" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="25">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="5" width="10" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="40">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="6" y="0" width="10" height="10"/>
+   </objectgroup>
+  </tile>
+  <tile id="41">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="10" height="10"/>
+   </objectgroup>
+  </tile>
+  <tile id="64">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="5" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="65">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="16" height="10"/>
+   </objectgroup>
+  </tile>
+  <tile id="66">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="67">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="5" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="68">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="69">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="10" y="10" width="6" height="6"/>
+   </objectgroup>
+  </tile>
+  <tile id="70">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="10" width="16" height="6"/>
+   </objectgroup>
+  </tile>
+  <tile id="71">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="10" width="6" height="6"/>
+   </objectgroup>
+  </tile>
+  <tile id="72">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="1" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="73">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="1" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="80">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="11" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="82">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="6" y="0" width="10" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="83">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="5" y="0" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="84">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="85">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="11" y="0" width="5" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="87">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="5" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="88">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="0" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="89">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="96">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="5" y="0" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="97">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="5" width="16" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="98">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="10" height="10"/>
+   </objectgroup>
+  </tile>
+  <tile id="101">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="11" y="0" width="5" height="5"/>
+   </objectgroup>
+  </tile>
+  <tile id="102">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="16" height="5"/>
+   </objectgroup>
+  </tile>
+  <tile id="103">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="3" height="5"/>
+   </objectgroup>
+  </tile>
+  <wangsets>
+   <wangset name="未命名集" type="corner" tile="-1">
+    <wangcolor name="" color="#00aaff" tile="-1" probability="1"/>
+    <wangcolor name="" color="#00ff00" tile="-1" probability="1"/>
+    <wangcolor name="" color="#aa0000" tile="-1" probability="1"/>
+    <wangcolor name="" color="#000000" tile="-1" probability="1"/>
+    <wangtile tileid="0" wangid="0,2,0,2,0,2,0,2"/>
+    <wangtile tileid="4" wangid="0,3,0,3,0,3,0,3"/>
+    <wangtile tileid="5" wangid="0,3,0,3,0,3,0,3"/>
+    <wangtile tileid="6" wangid="0,3,0,3,0,3,0,3"/>
+    <wangtile tileid="21" wangid="0,2,0,1,0,2,0,2"/>
+    <wangtile tileid="22" wangid="0,2,0,1,0,1,0,2"/>
+    <wangtile tileid="23" wangid="0,2,0,2,0,1,0,2"/>
+    <wangtile tileid="24" wangid="0,1,0,2,0,1,0,1"/>
+    <wangtile tileid="25" wangid="0,1,0,1,0,2,0,1"/>
+    <wangtile tileid="37" wangid="0,1,0,1,0,2,0,2"/>
+    <wangtile tileid="38" wangid="0,1,0,1,0,1,0,1"/>
+    <wangtile tileid="39" wangid="0,2,0,2,0,1,0,1"/>
+    <wangtile tileid="40" wangid="0,2,0,1,0,1,0,1"/>
+    <wangtile tileid="41" wangid="0,1,0,1,0,1,0,2"/>
+    <wangtile tileid="53" wangid="0,1,0,2,0,2,0,2"/>
+    <wangtile tileid="54" wangid="0,1,0,2,0,2,0,1"/>
+    <wangtile tileid="55" wangid="0,2,0,2,0,2,0,1"/>
+    <wangtile tileid="64" wangid="0,2,0,4,0,2,0,2"/>
+    <wangtile tileid="65" wangid="0,2,0,4,0,4,0,2"/>
+    <wangtile tileid="66" wangid="0,2,0,2,0,4,0,2"/>
+    <wangtile tileid="67" wangid="0,4,0,2,0,4,0,4"/>
+    <wangtile tileid="68" wangid="0,4,0,4,0,2,0,4"/>
+    <wangtile tileid="69" wangid="0,2,0,3,0,2,0,2"/>
+    <wangtile tileid="70" wangid="0,2,0,3,0,3,0,2"/>
+    <wangtile tileid="71" wangid="0,2,0,2,0,3,0,2"/>
+    <wangtile tileid="72" wangid="0,3,0,2,0,3,0,3"/>
+    <wangtile tileid="73" wangid="0,3,0,3,0,2,0,3"/>
+    <wangtile tileid="80" wangid="0,4,0,4,0,2,0,2"/>
+    <wangtile tileid="81" wangid="0,4,0,4,0,4,0,4"/>
+    <wangtile tileid="82" wangid="0,2,0,2,0,4,0,4"/>
+    <wangtile tileid="83" wangid="0,2,0,4,0,4,0,4"/>
+    <wangtile tileid="84" wangid="0,4,0,4,0,4,0,2"/>
+    <wangtile tileid="85" wangid="0,3,0,3,0,2,0,2"/>
+    <wangtile tileid="86" wangid="0,3,0,3,0,3,0,3"/>
+    <wangtile tileid="87" wangid="0,2,0,2,0,3,0,3"/>
+    <wangtile tileid="88" wangid="0,2,0,3,0,3,0,3"/>
+    <wangtile tileid="89" wangid="0,3,0,3,0,3,0,2"/>
+    <wangtile tileid="96" wangid="0,4,0,2,0,2,0,2"/>
+    <wangtile tileid="97" wangid="0,4,0,2,0,2,0,4"/>
+    <wangtile tileid="98" wangid="0,2,0,2,0,2,0,4"/>
+    <wangtile tileid="101" wangid="0,3,0,2,0,2,0,2"/>
+    <wangtile tileid="102" wangid="0,3,0,2,0,2,0,3"/>
+    <wangtile tileid="103" wangid="0,2,0,2,0,2,0,3"/>
+   </wangset>
+  </wangsets>
+ </tileset>
+ <tileset firstgid="257" name="isometric_grass" tilewidth="16" tileheight="16" spacing="2" margin="1" tilecount="256" columns="16">
+  <image source="../img/isometric_grass.png" width="288" height="288"/>
+  <tile id="16">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="5" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="17">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="16" height="10"/>
+   </objectgroup>
+  </tile>
+  <tile id="18">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="24">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="7" y="5" width="9" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="25">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="5" width="10" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="40">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="6" y="0" width="10" height="10"/>
+   </objectgroup>
+  </tile>
+  <tile id="41">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="10" height="10"/>
+   </objectgroup>
+  </tile>
+  <tile id="64">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="5" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="65">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="16" height="10"/>
+   </objectgroup>
+  </tile>
+  <tile id="66">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="67">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="5" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="68">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="5" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="69">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="10" y="10" width="6" height="6"/>
+   </objectgroup>
+  </tile>
+  <tile id="70">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="10" width="16" height="6"/>
+   </objectgroup>
+  </tile>
+  <tile id="71">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="10" width="6" height="6"/>
+   </objectgroup>
+  </tile>
+  <tile id="72">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="1" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="73">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="1" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="80">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="11" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="82">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="6" y="0" width="10" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="83">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="5" y="0" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="84">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="85">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="11" y="0" width="5" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="87">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="5" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="88">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="0" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="89">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="96">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="5" y="0" width="11" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="97">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="5" width="16" height="11"/>
+   </objectgroup>
+  </tile>
+  <tile id="98">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="10" height="10"/>
+   </objectgroup>
+  </tile>
+  <tile id="101">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="11" y="0" width="5" height="5"/>
+   </objectgroup>
+  </tile>
+  <tile id="102">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="16" height="5"/>
+   </objectgroup>
+  </tile>
+  <tile id="103">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="3" height="5"/>
+   </objectgroup>
+  </tile>
+  <wangsets>
+   <wangset name="未命名集" type="corner" tile="-1">
+    <wangcolor name="" color="#00aaff" tile="-1" probability="1"/>
+    <wangcolor name="" color="#00ff00" tile="-1" probability="1"/>
+    <wangcolor name="" color="#aa0000" tile="-1" probability="1"/>
+    <wangcolor name="" color="#000000" tile="-1" probability="1"/>
+    <wangtile tileid="0" wangid="0,2,0,2,0,2,0,2"/>
+    <wangtile tileid="4" wangid="0,3,0,3,0,3,0,3"/>
+    <wangtile tileid="5" wangid="0,3,0,3,0,3,0,3"/>
+    <wangtile tileid="6" wangid="0,3,0,3,0,3,0,3"/>
+    <wangtile tileid="21" wangid="0,2,0,1,0,2,0,2"/>
+    <wangtile tileid="22" wangid="0,2,0,1,0,1,0,2"/>
+    <wangtile tileid="23" wangid="0,2,0,2,0,1,0,2"/>
+    <wangtile tileid="24" wangid="0,1,0,2,0,1,0,1"/>
+    <wangtile tileid="25" wangid="0,1,0,1,0,2,0,1"/>
+    <wangtile tileid="37" wangid="0,1,0,1,0,2,0,2"/>
+    <wangtile tileid="38" wangid="0,1,0,1,0,1,0,1"/>
+    <wangtile tileid="39" wangid="0,2,0,2,0,1,0,1"/>
+    <wangtile tileid="40" wangid="0,2,0,1,0,1,0,1"/>
+    <wangtile tileid="41" wangid="0,1,0,1,0,1,0,2"/>
+    <wangtile tileid="53" wangid="0,1,0,2,0,2,0,2"/>
+    <wangtile tileid="54" wangid="0,1,0,2,0,2,0,1"/>
+    <wangtile tileid="55" wangid="0,2,0,2,0,2,0,1"/>
+    <wangtile tileid="64" wangid="0,2,0,4,0,2,0,2"/>
+    <wangtile tileid="65" wangid="0,2,0,4,0,4,0,2"/>
+    <wangtile tileid="66" wangid="0,2,0,2,0,4,0,2"/>
+    <wangtile tileid="67" wangid="0,4,0,2,0,4,0,4"/>
+    <wangtile tileid="68" wangid="0,4,0,4,0,2,0,4"/>
+    <wangtile tileid="69" wangid="0,2,0,3,0,2,0,2"/>
+    <wangtile tileid="70" wangid="0,2,0,3,0,3,0,2"/>
+    <wangtile tileid="71" wangid="0,2,0,2,0,3,0,2"/>
+    <wangtile tileid="72" wangid="0,3,0,2,0,3,0,3"/>
+    <wangtile tileid="73" wangid="0,3,0,3,0,2,0,3"/>
+    <wangtile tileid="80" wangid="0,4,0,4,0,2,0,2"/>
+    <wangtile tileid="81" wangid="0,4,0,4,0,4,0,4"/>
+    <wangtile tileid="82" wangid="0,2,0,2,0,4,0,4"/>
+    <wangtile tileid="83" wangid="0,2,0,4,0,4,0,4"/>
+    <wangtile tileid="84" wangid="0,4,0,4,0,4,0,2"/>
+    <wangtile tileid="85" wangid="0,3,0,3,0,2,0,2"/>
+    <wangtile tileid="86" wangid="0,3,0,3,0,3,0,3"/>
+    <wangtile tileid="87" wangid="0,2,0,2,0,3,0,3"/>
+    <wangtile tileid="88" wangid="0,2,0,3,0,3,0,3"/>
+    <wangtile tileid="89" wangid="0,3,0,3,0,3,0,2"/>
+    <wangtile tileid="96" wangid="0,4,0,2,0,2,0,2"/>
+    <wangtile tileid="97" wangid="0,4,0,2,0,2,0,4"/>
+    <wangtile tileid="98" wangid="0,2,0,2,0,2,0,4"/>
+    <wangtile tileid="101" wangid="0,3,0,2,0,2,0,2"/>
+    <wangtile tileid="102" wangid="0,3,0,2,0,2,0,3"/>
+    <wangtile tileid="103" wangid="0,2,0,2,0,2,0,3"/>
+   </wangset>
+  </wangsets>
+ </tileset>
+ <tileset firstgid="513" source="all.tsx"/>
+ <tileset firstgid="1644" source="newtile.tsx"/>
+ <layer id="2" name="图块层 2" width="30" height="20">
+  <data encoding="csv">
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,
+553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553,553
+</data>
+ </layer>
+ <layer id="3" name="图块层 3" width="30" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,536,537,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,575,576,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,563,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,563,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,563,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,563,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,563,0,0,0,0,0,0,0,0,890,0,0,0,0,0,0,0,
+0,0,0,848,0,0,0,0,0,0,0,563,0,563,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,563,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,563,563,0,0,0,0,0,0,0,0,0,0,0,0,0,563,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,563,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,849,0,0,
+0,0,0,0,848,0,0,0,0,0,0,0,0,0,851,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,563,0,0,0,0,0,0,0,
+0,0,0,563,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,563,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,563,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="4" name="object">
+  <object id="1" x="2" y="3.33333">
+   <polygon points="0,0 -0.666667,313.333 474.667,314.667 475.333,-2 472.667,-1.33333 471.333,308.667 4.66667,310 7.33333,-0.666667"/>
+  </object>
+  <object id="2" x="14" y="4.66667">
+   <polygon points="0,0 461.333,-2.66667 461.333,1.33333 -4.66667,8"/>
+  </object>
+ </objectgroup>
+</map>
